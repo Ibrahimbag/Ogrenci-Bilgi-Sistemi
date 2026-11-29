@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Staj_Takip_Sistemi", "Staj_Takip_Sistemi.csproj", "{D6715E19-5F30-4A36-BE3F-8F8F98FB4AD9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6715E19-5F30-4A36-BE3F-8F8F98FB4AD9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6715E19-5F30-4A36-BE3F-8F8F98FB4AD9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6715E19-5F30-4A36-BE3F-8F8F98FB4AD9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6715E19-5F30-4A36-BE3F-8F8F98FB4AD9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F815C0F-B314-4ACD-97F2-73153DA3B355}
+	EndGlobalSection
+EndGlobal

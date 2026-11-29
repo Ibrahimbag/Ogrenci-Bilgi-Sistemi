@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a8727b9d755c4f398d59cfb3a6665953" Name="Diagram1">
+        <EntityTypeShape EntityType="StudentDBModel.LessonRegistrations" Width="1.5" PointX="2.25" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="StudentDBModel.Lessons" Width="1.5" PointX="0.5" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="StudentDBModel.Students" Width="1.5" PointX="0.5" PointY="3.75" IsExpanded="true" />
+        <AssociationConnector Association="StudentDBModel.FK__LessonReg__Lesso__628FA481" ManuallyRouted="false" />
+        <AssociationConnector Association="StudentDBModel.FK__LessonReg__Stude__619B8048" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
