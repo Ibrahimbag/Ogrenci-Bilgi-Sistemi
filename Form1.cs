@@ -33,6 +33,7 @@ namespace Staj_Takip_Sistemi
         }
 
         StudentDBEntities db = new StudentDBEntities();
+
         int RegistryID = 0;
         int StudentID = 0;
         int LessonID = 0;
@@ -108,6 +109,8 @@ namespace Staj_Takip_Sistemi
             student.Name = txtNameStudent.Text;
             student.Surname= txtSurname.Text;
             student.Email= txtEmail.Text;
+            
+            db.SaveChanges();
 
             listele();
         }
@@ -139,6 +142,8 @@ namespace Staj_Takip_Sistemi
             lesson.Akts = sldAkts.Value;
             lesson.Semester = cmbSemester.Text == "Güz" ? false : true;
 
+            db.SaveChanges();
+
             listele();
         }
 
@@ -155,8 +160,8 @@ namespace Staj_Takip_Sistemi
         {
             LessonRegistrations registry = new LessonRegistrations
             {
-                StudentID = int.Parse(nmrStudentID.Value.ToString()),
-                LessonID = int.Parse(nmrLessonID.Value.ToString())
+                StudentID = decimal.ToInt32(nmrStudentID.Value),
+                LessonID = decimal.ToInt32(nmrLessonID.Value)
             };
 
             db.LessonRegistrations.Add(registry);
@@ -174,11 +179,16 @@ namespace Staj_Takip_Sistemi
             listele();
         }
 
+        void getIds()
+        {
+            StudentID = decimal.ToInt32(nmrIdStudent.Value);
+            LessonID = decimal.ToInt32(nmrIdLesson.Value);
+            RegistryID = decimal.ToInt32(nmrRegistryID.Value);
+        }
+
         private void nmrId_ValueChanged(object sender, EventArgs e)
         {
-            StudentID = int.Parse(nmrStudentID.Value.ToString());
-            LessonID = int.Parse(nmrLessonID.Value.ToString());
-            RegistryID = int.Parse(nmrRegistryID.Value.ToString());
+            getIds();
         }
 
         private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)

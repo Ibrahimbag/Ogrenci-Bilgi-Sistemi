@@ -12,7 +12,7 @@
           <Property Name="RegistryID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
           <Property Name="StudentID" Type="int" />
           <Property Name="LessonID" Type="int" />
-          <Property Name="RegistrationDate" Type="datetime" Nullable="false" />
+          <Property Name="RegistrationDate" Type="datetime2" Precision="7" Nullable="false" />
         </EntityType>
         <EntityType Name="Lessons">
           <Key>
@@ -34,7 +34,7 @@
           <Property Name="Surname" Type="nvarchar" MaxLength="50" Nullable="false" />
           <Property Name="Email" Type="nvarchar" MaxLength="150" Nullable="false" />
         </EntityType>
-        <Association Name="FK__LessonReg__Lesso__628FA481">
+        <Association Name="FK__LessonReg__Lesso__7F2BE32F">
           <End Role="Lessons" Type="Self.Lessons" Multiplicity="0..1" />
           <End Role="LessonRegistrations" Type="Self.LessonRegistrations" Multiplicity="*" />
           <ReferentialConstraint>
@@ -46,7 +46,7 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK__LessonReg__Stude__619B8048">
+        <Association Name="FK__LessonReg__Stude__7E37BEF6">
           <End Role="Students" Type="Self.Students" Multiplicity="0..1" />
           <End Role="LessonRegistrations" Type="Self.LessonRegistrations" Multiplicity="*" />
           <ReferentialConstraint>
@@ -62,11 +62,11 @@
           <EntitySet Name="LessonRegistrations" EntityType="Self.LessonRegistrations" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Lessons" EntityType="Self.Lessons" Schema="dbo" store:Type="Tables" />
           <EntitySet Name="Students" EntityType="Self.Students" Schema="dbo" store:Type="Tables" />
-          <AssociationSet Name="FK__LessonReg__Lesso__628FA481" Association="Self.FK__LessonReg__Lesso__628FA481">
+          <AssociationSet Name="FK__LessonReg__Lesso__7F2BE32F" Association="Self.FK__LessonReg__Lesso__7F2BE32F">
             <End Role="Lessons" EntitySet="Lessons" />
             <End Role="LessonRegistrations" EntitySet="LessonRegistrations" />
           </AssociationSet>
-          <AssociationSet Name="FK__LessonReg__Stude__619B8048" Association="Self.FK__LessonReg__Stude__619B8048">
+          <AssociationSet Name="FK__LessonReg__Stude__7E37BEF6" Association="Self.FK__LessonReg__Stude__7E37BEF6">
             <End Role="Students" EntitySet="Students" />
             <End Role="LessonRegistrations" EntitySet="LessonRegistrations" />
           </AssociationSet>
@@ -83,9 +83,9 @@
           <Property Name="RegistryID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
           <Property Name="StudentID" Type="Int32" />
           <Property Name="LessonID" Type="Int32" />
-          <Property Name="RegistrationDate" Type="DateTime" Nullable="false" Precision="3" />
-          <NavigationProperty Name="Lessons" Relationship="Self.FK__LessonReg__Lesso__628FA481" FromRole="LessonRegistrations" ToRole="Lessons" />
-          <NavigationProperty Name="Students" Relationship="Self.FK__LessonReg__Stude__619B8048" FromRole="LessonRegistrations" ToRole="Students" />
+          <Property Name="RegistrationDate" Type="DateTime" Nullable="false" Precision="7" />
+          <NavigationProperty Name="Lessons" Relationship="Self.FK__LessonReg__Lesso__7F2BE32F" FromRole="LessonRegistrations" ToRole="Lessons" />
+          <NavigationProperty Name="Students" Relationship="Self.FK__LessonReg__Stude__7E37BEF6" FromRole="LessonRegistrations" ToRole="Students" />
         </EntityType>
         <EntityType Name="Lessons">
           <Key>
@@ -97,7 +97,7 @@
           <Property Name="Credit" Type="Int32" Nullable="false" />
           <Property Name="Akts" Type="Int32" Nullable="false" />
           <Property Name="Semester" Type="Boolean" Nullable="false" />
-          <NavigationProperty Name="LessonRegistrations" Relationship="Self.FK__LessonReg__Lesso__628FA481" FromRole="Lessons" ToRole="LessonRegistrations" />
+          <NavigationProperty Name="LessonRegistrations" Relationship="Self.FK__LessonReg__Lesso__7F2BE32F" FromRole="Lessons" ToRole="LessonRegistrations" />
         </EntityType>
         <EntityType Name="Students">
           <Key>
@@ -107,9 +107,9 @@
           <Property Name="Name" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
           <Property Name="Surname" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
           <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
-          <NavigationProperty Name="LessonRegistrations" Relationship="Self.FK__LessonReg__Stude__619B8048" FromRole="Students" ToRole="LessonRegistrations" />
+          <NavigationProperty Name="LessonRegistrations" Relationship="Self.FK__LessonReg__Stude__7E37BEF6" FromRole="Students" ToRole="LessonRegistrations" />
         </EntityType>
-        <Association Name="FK__LessonReg__Lesso__628FA481">
+        <Association Name="FK__LessonReg__Lesso__7F2BE32F">
           <End Role="Lessons" Type="Self.Lessons" Multiplicity="0..1" />
           <End Role="LessonRegistrations" Type="Self.LessonRegistrations" Multiplicity="*" />
           <ReferentialConstraint>
@@ -121,7 +121,7 @@
             </Dependent>
           </ReferentialConstraint>
         </Association>
-        <Association Name="FK__LessonReg__Stude__619B8048">
+        <Association Name="FK__LessonReg__Stude__7E37BEF6">
           <End Role="Students" Type="Self.Students" Multiplicity="0..1" />
           <End Role="LessonRegistrations" Type="Self.LessonRegistrations" Multiplicity="*" />
           <ReferentialConstraint>
@@ -137,11 +137,11 @@
           <EntitySet Name="LessonRegistrations" EntityType="Self.LessonRegistrations" />
           <EntitySet Name="Lessons" EntityType="Self.Lessons" />
           <EntitySet Name="Students" EntityType="Self.Students" />
-          <AssociationSet Name="FK__LessonReg__Lesso__628FA481" Association="Self.FK__LessonReg__Lesso__628FA481">
+          <AssociationSet Name="FK__LessonReg__Lesso__7F2BE32F" Association="Self.FK__LessonReg__Lesso__7F2BE32F">
             <End Role="Lessons" EntitySet="Lessons" />
             <End Role="LessonRegistrations" EntitySet="LessonRegistrations" />
           </AssociationSet>
-          <AssociationSet Name="FK__LessonReg__Stude__619B8048" Association="Self.FK__LessonReg__Stude__619B8048">
+          <AssociationSet Name="FK__LessonReg__Stude__7E37BEF6" Association="Self.FK__LessonReg__Stude__7E37BEF6">
             <End Role="Students" EntitySet="Students" />
             <End Role="LessonRegistrations" EntitySet="LessonRegistrations" />
           </AssociationSet>
